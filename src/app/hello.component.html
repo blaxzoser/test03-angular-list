@@ -1,0 +1,13 @@
+<section data-test-id="page-number-buttons">
+  <button
+    *ngFor="let page of [].constructor(totalPages); let i = index"
+    (click)="setResponse(i + 1)"
+  >
+    {{ i + 1 }}
+  </button>
+</section>
+<ul data-test-id="football-competitions">
+  <li *ngFor="let item of apiResponse?.data">
+    Competition {{ item.name }} won by {{ item.winner }} in year {{ item.year }}
+  </li>
+</ul>
